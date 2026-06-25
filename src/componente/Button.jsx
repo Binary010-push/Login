@@ -1,9 +1,11 @@
-export default function Buton(){
+import React from "react"
 
-    return(
+
+export default function Buttonn({ name }) {
+    return (
         <div>
-            <div className="mt-3">
-                <button className=" btn btn-info">Entrar</button>
+            <div>
+                <button type=" submit" onClick={name} className=" btn btn-info w-100 mt-2 rounded-2">Entrar</button>
             </div>
         </div>
     )
